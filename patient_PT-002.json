@@ -1,0 +1,15 @@
+{
+    "patient_id": "PT-002",
+    "name": "Jane Smith",
+    "age": 38,
+    "gender": "Female",
+    "vitals": {
+        "Heart Rate": "AKodTrKI5bEocwoXp04P+0pm7VgM3RGTj/KmE1cGiMjuM1E6uwDAZBgYoPNvVAETvATkfGTK5AqBjmRe2zF2qsbPqbjYStdpjdYkA8Zj8UxhyCy/0yvljVQG9/GPzy3D3Wsv4NwUGGzXoYl4FqfOQ2KB0sCJupNYOXxRZd+mhuY+p6KLpc6tg9UmiK3lJywVV4w/MzG8Z3RfC+H3gHO6RzSxhrP5okUBl9UUOiecrYxcovho2APLNhX/f/uOIWhXgUhzGg70KFIGri/T2OYScgM5W9Y8Y9hnfFfMiFhktOFY7jP6oVEmAjkpMa7cGyLv9DPYANOEWyFylgcJiDJnRg==",
+        "Blood Pressure": "jDRV5UrkPsTgs1IdMaKRfB1YxcMoZM84GwBDFVGkrzQuI5EmBvT3IEo5lF0j6GfSD++RmTxOCDX6M1Sl+93gREHWJKWu2w1mNu1g82icGtEMEpWCuQ9ZfCKlf1bctlWXC4aOTCNqjj+pRLtTSKHnRAJYt9nrgrRXKtAAb4FUbspbdSdkR1+HlL743cIBaWrR61yp9F4M4Si73MdmR+GwVKcfsucWo2WPlbHQfNFuRQtdSZbsFZepwDQM7Pi5hv5gTd7DZEO2RZ5cHp4zF8mW+oyc1VoFOWtsWESonbEFhwXW4CCd5hfpmx4TYEpG1/ROXwEA10Qd8TKwIDaHRcudrQ==",
+        "Temperature": "fmq4cscH1DOlUWLaz0GbvhnKV437DQt2y7cqkgbn54CDfGx3k09Jo2eZvb4DV/Nd9r/E5Kn/uKi+Mxb/m6F7bOU3sfmb27eybkFCnsuWetNOCSnwiDxZ/ga0ZEJp9gRW8X8IQv4hFYzQ7r5n+bOZsDj2FIOGAtapsjbFy0/Sb3YwRBuTRPIzeRga/6pknvu2GoJC1wd+axVIqwyAOuDozIMoTZl1xch8YDn9Y9xQXxVnSD3J44TasTdTqRHiPzlrfpbS2vhso/LQmNqnqHCGeihOhusCBAdmYZvsNjcjk3rsRvlBq3rXhrBOdTfpBn7qsG9+g8mst2zs23ykB3SD9Q==",
+        "Oxygen Saturation": "D34lUsx2qXb9Ih8BE9opWLDoVDxmR5TISTFXuJ1T0GDCroveb2AcYBQdUgbN8TZN9ITHd7Po90sA/UYIAtFXXDZKhSqBW1pwoTw04zLrg9mj2HbK932ApOyjDvhbSX48eVYbolFPZ0yz9qVGtYTZqQFellsQKS5F66pDzv5pgNjDRh+C64l/m4ZlOMDxJ/4risI5N0HSjL+/os6QM4ST+mlDXsZLLRcjLI9RCROHjHGL8sht69fb0zzBUOxr/d4ERULBiE/VeOGMBiW7Kf7IEXPvGQELu1ZJl3I6PfiPKrbYe3TC6LvwWsil6H5wqIk8613LJbmb5CEpCVhSwJ8CPQ==",
+        "Respiratory Rate": "l6q2lIfxG0TBHYBWP66Rdga0+tGY0NTMcZRxnrSJfZVX3BCZvrMyye8hbihug5VI+n+zB9GeOnIkXY/nM8xyA9GTkj3IF9EjsZL+r9jum0Vm9ObJISZwXA0NBB1cMSgQmDseV3hGRcGbuxH9U2LVnlqtvaFmdeLB+vmKMz9y5USDIiI3HIRbJnkfcCXIdjyprRi+Y0d9WHHtRE9v3C7MgDChZAS86aGY4XaPgzlq/M3aa9Dp0dRxEzXPRQ9BDt3l/57/UyGL6fhu29wELyuDZxkkIPyr+fHAAFkk7pGu6gIrs4ia897CypBq19lkOQ6xCMj+EjBTHwwRIoiiZMPBKQ=="
+    },
+    "recorded_at": "2026-06-25 13:46:44",
+    "encrypted": true
+}

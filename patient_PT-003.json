@@ -1,0 +1,15 @@
+{
+    "patient_id": "PT-003",
+    "name": "Carlos Mendez",
+    "age": 62,
+    "gender": "Male",
+    "vitals": {
+        "Heart Rate": "epkQVm6kkr7FaJTs4t7e8kjVJEB4XfoVlvuJACQ1xf3NifnN2tVD6WYyHRqT+3URi/9f7j2+T1pVX0ZNH3lvGf2UGezqVsOMX83dmgW8QYOnDh2tQbCEo9GR6UyA5JVXa/ggfXyPx3H1QehCRT+J1xbJsuAe/2tIEvdEcR4AcYTi8OAuq1nWbOsqRPTl8wbVhY4KyxfboG4/rMRsXLfVpzIkGOIlFwxwuQUzlTRc1LKVYXOUboFOU4wseYbkd3PELRF3wdZKLbUEZtDatOTLU+O1/9U8rG7tG7cy3zQcrIGQ4/X5GFnyuIz7g6fC904IdG0+KZENTNtlbU0dKEu1Hg==",
+        "Blood Pressure": "MX9MhJ1zNeJJThce98WDR/+uzTHd/Mh27E4dCwQIDKMwioezPpHVgn5dpfN2HTw7OxiW8k0T4q41b6hYNKV5AtkKMK6LCxc9ekTPOta8FVYH8SdawqV6BIVpTo68awH2O02X7B6IFKyWqH7jcgI84ZXK0hk8/R3sNx50kti2lf29Yp8kOlrNx57h9/Cat5MCVSH0EVQ67i9PtoeM7blAVIY1fh/MGwrEacDcf5eeQSGODvCIzFwhdthpsm6KNCLOONqOpwwT2p9CkSualWdkI22N4tZ+zst/htazpeOxZ/N0PKzsDcQmBnDJ9rcXmqbTE6vAtSmJKN8MDhEqKl7XBw==",
+        "Temperature": "OVl5eiau8W86374mJ9dlYGtjazswt3WV2Eehhl3Nz2afsZuIA0yzrhH7W/xWVrQyIS7asKssEqEO0m/S7VMU8ktuR3iL3CoFXyGhOdTLIIIy4jm3e1yUe8hQ/EKFgW0zqwshJvveCK+aWJmM1yr9DSWUADFrsc6UZCq7KPdrDVCbeW2RDJHZ5I7AUG1d0KLedrPgVjrhvE//ShLeVIq1FwR0ZyIe/wLteOqGM6We9LJGU7/jnseRZDJ6daq/IRwsBrHwQB7HslvVIeJ4ca+JKP4v/M+nTUto0/1/uHUf2j3KqPUOGXYbjTleBxqXPQj1gmkQo7lFg3BNxjtyuieilw==",
+        "Oxygen Saturation": "RbFkvwc/MhSmQS1e4VKXzsfPmMOEpHvF+eGNH+wwd3s9KFviGGspqhq/IJljZOde9cfXgWdR1Bu97Kz+U8aeB+v80kevwIfmUjijMZ6hNTRwXYuRUkfWPR8OkyT+QySROs7SOpVOwtacnQujaVnDw9syHN2bEp3RZwukyn98GhfPaynDQHQoLFfWnX0eDMcie8AyMB+khS3RbJJoxas5HY+YUYUl5nrfiBH9fdL1uINewvbqhwvZaFzOuNhL50Vf6brdD9Q9v2QVciBI04tPgifb5g0RxFOJhlRF0l9/KkoPa1rYde7UyiAS5iMDEQOSwTNnI1CnvsEgGXntoGkRYw==",
+        "Respiratory Rate": "YlfQsJeJqBoupcftMJz7gs8FnbPnJJdimoJZbshGc7cEWkeHV11Y6QVgLlT7fQWZc64wcV7BI286ausE0pu/Sh0bX+e6HHu2bwAeAojKD3RYHQMlfx+icfTywnc8vCmK3Uy/nKqUuh609T/9uR3XWBwhPbbzdSRWz4cBdenucVyZ7p0FzglsKG8TR//RhbIEiuQjpbRfX6UkZwnFb4H0RLVT8WyXpHcU43t7c+LqRD2+RvhFGFMAr7DY8zDIHt+2Br51ctdlzw/YgU6mMYqmm2IJuUQxIZj6zJjTmud5uhQuZIFKAxgkWmjrfMYdWNONNGG/wORbqTKRIbXTvM29Uw=="
+    },
+    "recorded_at": "2026-06-25 13:46:44",
+    "encrypted": true
+}

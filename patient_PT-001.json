@@ -1,0 +1,15 @@
+{
+    "patient_id": "PT-001",
+    "name": "John Doe",
+    "age": 45,
+    "gender": "Male",
+    "vitals": {
+        "Heart Rate": "am5POWUlpj/kEeIWDPl8l0NVfAtZKgqYq8Nu1zU0KUa/NM+gqnBr7W0PDj9I3wCWNt6ZX0CzjkgVZLVN6kHtwCf5UPCBui8s9U2lBoQrKY+2HNeTvZCD96OAmSaJrbrE9xkMqFJgbaLFfgkEA6VZOAOqq+a18f3u1pT9NvUyO7/WbzMq4CN9uMb5KIyEbxKrrnPx85XyAJb0XDZ9HpfoDDt2zx/j7wjHt9JmNpHR4f3WWK/PvpNgmy52iNyQcdH8Xe7RMdLg/Ne+Iokp+W5gYSRag1EfmL0S7uMTgafo9AARfb2B3oJehR32TJyPB6ioPG5Nuu32x8en2xweyG2RyQ==",
+        "Blood Pressure": "GRwjyvM8kbko59vtrsIOA0Z0aqQUerInWlt81lTTc9L6dGlPgfiPy8fl6/5qG+pZDJtWVfec6v8BtpfkeYOThTeaqb7V8gHoPNkLj+YvwY3W+BkpLX6onHstZpVFKd4HBjq1hx3MRkQht+5s8RaXjH+/Uxh5AxP5UTosyNnzjWXXndlJNG9a96ou3B4+8F+UWaOxCTW4cDJDV1Y9OcA7CdEMEK1IcREtDZqb9Hw1tSc52RpwN/EQD7mB/o4BLeEGY08wo9FLbyo66JmayHLnUAl7z6cxU3fQT9gmEpuD0NKpYC2XV2IaSRHToNL1CBSWKP6JKBHxgpasuy4bz6xljQ==",
+        "Temperature": "RBUPOYbOwXvRjMPtQEL/Dgz8NGB/2ye7wJepwdE5Xuc+4ZK6fRmpbEIK2ToAw0mHaNVyqYIwtUP8FkERSAv+arKWB5VBu7P7D+oTxHyDn3DhNd3RfgFsqJyWWDJcd3Q5ewUnQFdt8n0HxWBux30Oj46y++dKAolBArEzaNxNFDmTsqWi8B6MalhoBH6Vsh8FtayYFFa+LA/0yzSkCN4KR3pNqFZdUQb+bRoS4fIzzyZ9x4FQWv4fzcGTaWsPlxSvBNUuaJnVl4a3ZDzn38O9Jlpv8RSjjLr1oV/3yLp+72T9nJ94MZvgv8p+JWeZ888esUaxATpBN0qhz3CrCyFEUw==",
+        "Oxygen Saturation": "aHqHgsJET/jJG9F4NjqSFkHovuUFilWqG44TIbdxTBMDvi+9fLZfx5UBdd4Dp3sC8a/5DMPAVM7EEnNCJ+J9ArjDghvNKdLzm76faq+FcIDt0zj5EMat8zrnTvk5xMldYlghaTr2MlMCzA1mfliYm7yX1mBCI7ckhP3cpCe12LsI5E3cl847MqwXS0RZZ29DqSqC/7p0esk0J2j7Fqxp1yY+9fJomxVOiBGNE3/yZQPHevDM07cD7PgRo70UFYH34sKkaTfqI1i5clxBg+ghWGpyoJIz0IjCSUgO5Rcfm6j+Un7juJu4lFaBufIgZk4F6bX6Hp9dzwsimDNc8e9xDg==",
+        "Respiratory Rate": "afNKzmwFuTK60tz5db1lPSe+gCjew/5VLBQHhtDxB13M4jEUMfPfMMRQScVR6a/prMi83oIVeTgon//Oy7jJ1i9nxcucgeObUFvRdQgvyvmfmkz8BN/lrMOgrFDA0qKHbhmMFJW3CVS9sLGwLXdSeFOv1PYDbWNVmwBYX6XaWDBzbPTgatkpwaYow6iEVg/ofTPRHs/xR1hMpQvl8t9C3pV0bJF3iSeLBFAQkqCAWxmnqfmGC2gwN9A1immXmYgS1w6VgX8lHP/F+vmNjfx/oBoAmi7F5iy6qPAt8Ewmu3N5/cWai6lrMCkYKV1Ra+UmSiN40bPSsIIny7VA3KVSLQ=="
+    },
+    "recorded_at": "2026-06-25 13:46:44",
+    "encrypted": true
+}
