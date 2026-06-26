@@ -1,0 +1,60 @@
+══════════════════════════════════════════════════════════════════════
+  RSA-SIGNED PATIENT MONITORING AUDIT LOG
+  Generated: 2026-06-25 13:46:07
+══════════════════════════════════════════════════════════════════════
+
+[2026-06-25 13:46:07] PATIENT=John Doe | VITAL=Blood Pressure | STATUS=HIGH (Stage 1) | SEVERITY=WARNING
+  SIGNATURE : wKBa5yTpCoR6r5yRmJCTY7XdhETFWAUHR7amAFot8MV8Kgb3...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Jane Smith | VITAL=Blood Pressure | STATUS=HIGH (Stage 2) | SEVERITY=CRITICAL
+  SIGNATURE : bJJR6OCLIJb4D+rRK4j/cjieAzm611AFSTjYN1zPzZX9K5V+...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Jane Smith | VITAL=Body Temperature | STATUS=HIGH FEVER | SEVERITY=CRITICAL
+  SIGNATURE : LQnt9Nhp4aWmU8uA3jqpZYR29PPBTjegVkXFSarj7yFSOWLp...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Jane Smith | VITAL=Oxygen Saturation | STATUS=LOW (Mild Hypoxemia) | SEVERITY=WARNING
+  SIGNATURE : EOUzAeHa3k6QnTk5CLbFTKyYLKKfpUnfDjJZWArr01ru87Qr...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Jane Smith | VITAL=Respiratory Rate | STATUS=ELEVATED | SEVERITY=WARNING
+  SIGNATURE : CGe8SPAduwGqGmjlToBfuJyCZg1f3pbWn8RxuAFOsYS8h0D2...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Bob Johnson | VITAL=Heart Rate | STATUS=BRADYCARDIA (Critically Low) | SEVERITY=CRITICAL
+  SIGNATURE : bk6+GRYQrIfv8jpZQAS9qo78SePUac6bZ/98ucpeye/10Djk...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Bob Johnson | VITAL=Oxygen Saturation | STATUS=LOW (Mild Hypoxemia) | SEVERITY=WARNING
+  SIGNATURE : GA4qxyAk/rg7jk82WWe0cQfYamWFHJBolzhAbux6wO6WrnYe...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Bob Johnson | VITAL=Respiratory Rate | STATUS=ELEVATED | SEVERITY=WARNING
+  SIGNATURE : bvIh2DFqZnBpgn+v2c7jnttXNJ69yMgzC32Phx1HgIPvfreA...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Alice Williams | VITAL=Heart Rate | STATUS=TACHYCARDIA (Critically High) | SEVERITY=CRITICAL
+  SIGNATURE : vRUgJM7AjydcR+L/hT1cDu5KOe9f+/cT85+zeml3g16TiqSz...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Alice Williams | VITAL=Blood Pressure | STATUS=HIGH (Stage 2) | SEVERITY=CRITICAL
+  SIGNATURE : Qw4/gj5rdRAa1R2mPY8d8qfsLpUpbbJyCSNjZKOKRQRI1RPr...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Alice Williams | VITAL=Body Temperature | STATUS=HIGH FEVER | SEVERITY=CRITICAL
+  SIGNATURE : WsoMzYBePMmdbMgw/OPVOjR7ocez/3tJmlb8a4mkBpMSh+8y...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Alice Williams | VITAL=Oxygen Saturation | STATUS=DANGEROUS (Hypoxemia) | SEVERITY=CRITICAL
+  SIGNATURE : uruvwn2CRZApEIOhcHoTaENZUYSNxEFqL9Cpe56ZvS+DiPp0...
+  VERIFIED  : True
+
+[2026-06-25 13:46:07] PATIENT=Alice Williams | VITAL=Respiratory Rate | STATUS=CRITICAL | SEVERITY=CRITICAL
+  SIGNATURE : tSZPley290pyoBEriWqEd43THVIbr+ECU67NsUuPAG4OeMak...
+  VERIFIED  : True
+
+══════════════════════════════════════════════════════════════════════
+  END OF AUDIT LOG
+══════════════════════════════════════════════════════════════════════

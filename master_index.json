@@ -1,0 +1,26 @@
+{
+    "generated_at": "2026-06-25 13:46:44",
+    "total_patients": 3,
+    "encryption": "RSA-2048 PKCS#1 v1.5",
+    "key_files": {
+        "public_key": "hospital_pub.pem",
+        "private_key": "hospital_priv.pem (RESTRICTED ACCESS)"
+    },
+    "records": [
+        {
+            "patient_id": "PT-001",
+            "file": "patient_PT-001.json",
+            "encrypted": true
+        },
+        {
+            "patient_id": "PT-002",
+            "file": "patient_PT-002.json",
+            "encrypted": true
+        },
+        {
+            "patient_id": "PT-003",
+            "file": "patient_PT-003.json",
+            "encrypted": true
+        }
+    ]
+}
